@@ -1,0 +1,87 @@
+/*reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    background: #0f5132;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 22px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+}
+.nav-links li {
+    margin-left: 20px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero{
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0,6,),rgba(0,0,0,0,6)),
+    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding-top: 120px;
+}
+.hero h2{
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.hero p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.buttons{
+display: flex;
+justify-content: center;
+gap: 15px;
+}
+.btn{
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.whatsapp{
+    background: #25D366;
+    color: white;
+}
+.Facebook{
+    background: #1877F2;
+    color: white;
+}
+footer{
+    background: #222;
+    color: white;
+    text-align:center ;
+    padding: 15px5;
+}
+.section{
+    display: none; /*hide by default*/
+    width: 90%;/*take most of width*/
+    max-width: 1000px;/*prevent it from being too wide*/
+    margin: 80px auto;/*center horizontally and add vertical spacing*/
+    padding: 40px 20px;/*spacing inside the box*/
+    background: #f4f4f4;/*light backgrround for visibility*/
+    border-radius: 10px;/*rrounded coners*/
+    text-align: center;/* center text inside section*/
+    box-shadow: 0 4px 8px rgba(0,0,0,0,1);/*subtle shadow for nicer look*/
+}
+.section.active{
+    display: block;
+}
